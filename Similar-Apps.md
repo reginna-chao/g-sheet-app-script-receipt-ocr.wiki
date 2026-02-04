@@ -1,10 +1,10 @@
-# 具有類似功能的 App
+# 📱 具有類似功能的 App
 
 如果您覺得自架 Google Sheet 太麻煩，市面上也有許多優秀的替代 App。
 
 > **注意**：以下 App 評價僅供參考，請自行判斷是否適合。
 
-### [Pizo 群組分帳 App](https://pizo.app/zh-Hant/)
+### [🧾 Pizo 群組分帳 App](https://pizo.app/zh-Hant/)
 
 - **特色**：AI 掃描收據、專注於分帳系統。
 - **平台**：iOS / Android / 網頁版。
@@ -13,7 +13,7 @@
 - **推出時間**：預計 2025 年 11 月正式推出。
 - **備註**：適合有大量分帳需求的使用者。
 
-### [旅收](https://apps.apple.com/tw/app/旅收-日韓旅遊記帳與收據掃描/id6753734250)
+### [✈️ 旅收](https://apps.apple.com/tw/app/旅收-日韓旅遊記帳與收據掃描/id6753734250)
 
 - **特色**：AI 辨識照片 + 自動翻譯，針對日韓旅遊設計。支援拖曳分帳。
 - **費用**：完全免費無廣告。
@@ -22,7 +22,7 @@
 - **開發者**：台灣個人開發者 [Threads @ervis0718](https://www.threads.com/@ervis0718/post/DTXQAtuk6dM?xmt=AQF0o1IiqUEHzTFR9sY0Hww_kLO65NpKigSd4wyRdaDH1A)。
 - **推出時間**：預計 2026 年 1 月正式推出。
 
-### [旅拍日記 (旅拍立記)](https://apps.apple.com/tw/app/旅拍立記/id6756520736)
+### [📸 旅拍日記 (旅拍立記)](https://apps.apple.com/tw/app/旅拍立記/id6756520736)
 
 - **特色**：AI 辨識照片 + 自動翻譯。
 - **費用**：目前免費。
@@ -30,7 +30,7 @@
 - **開發者**：台灣個人開發者 [Threads @peipei11501](https://www.threads.com/@peipei11501/)。
 - **推出時間**：預計 2026 年 1 月正式推出。
 
-### [Dr.Wallet](https://www.drwallet.jp/)
+### [👛 Dr.Wallet](https://www.drwallet.jp/)
 
 - **特色**：老牌 AI 辨識照片記帳軟體，支援多種登入方式 (Email, Google, FB)。
 - **語言**：**只有日文介面**。
@@ -40,7 +40,7 @@
 - **開發者**：日本團隊 [BearTail X inc.](https://x.beartail.jp/)。
 - **推出時間**：2013 年 8 月。
 
-### 綜合比較表格
+### 📊 綜合比較表格
 
 | App 名稱      | 平台            | 費用                     | 主要特色                          | 語言/開發者         |
 | :------------ | :-------------- | :----------------------- | :-------------------------------- | :------------------ |
