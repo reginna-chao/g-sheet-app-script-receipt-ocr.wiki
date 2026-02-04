@@ -4,11 +4,11 @@
 
 ## 目錄
 
-1.  [Why 為什麼選擇這個方案？](Why.md)
+1.  [Why 為什麼選擇這個方案？](Why)
     - 風險與優缺點比較
     - 比較表格：個人 Google Sheet vs. 記帳 App
-2.  [如何開始](Getting-Started.md)
+2.  [如何開始](Getting-Started)
     - 方法 A：複製試算表
     - 方法 B：建立全新的試算表
-3.  [實際費用](Actual-Cost.md)
-4.  [具有類似功能的 App](Similar-Apps.md)
+3.  [實際費用](Actual-Cost)
+4.  [具有類似功能的 App](Similar-Apps)
