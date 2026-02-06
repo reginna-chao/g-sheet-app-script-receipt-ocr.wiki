@@ -11,17 +11,17 @@
 #### 一、前置作業
 
 1. 確認要放置 AI 辨識收據 Google 試算表的雲端硬碟資料夾，並且建立放置收據圖片的資料夾。
-   ![001_setup_create-folders.png](001_setup_create-folders.png)
+   ![001_setup_create-folders.png](images/001_setup_create-folders.png)
 
 2. 複製試算表範本，複製該份試算表到指定資料夾，選擇一種方式複製即可。
    1. [點我進入AI辨識收據範本](https://docs.google.com/spreadsheets/d/1-SsjJiuG6Cti5zD1-y2Uo7ZuEG3O1sqvAqHFd89CToU/edit?usp=sharing)。
    2. [點我複製試算表範本](https://docs.google.com/spreadsheets/d/1-SsjJiuG6Cti5zD1-y2Uo7ZuEG3O1sqvAqHFd89CToU/copy)
       1. 進入畫面會顯示警示，表示說這個試算表有設定 App Script（為了自動辨識收據的必要設定）。
-         ![002_1_spreadsheet_copy-warning.png](002_1_spreadsheet_copy-warning.png)
+         ![002_1_spreadsheet_copy-warning.png](images/002_1_spreadsheet_copy-warning.png)
       2. 點擊「建立副本」按鈕，會直接建立在雲端硬碟最外層目錄。
       3. （建議）移動試算表，點擊左上角的資料夾「移動」試算表。
-         ![002_2_spreadsheet_click-move.png](002_2_spreadsheet_click-move.png)
-         ![002_3_spreadsheet_move.png](002_3_spreadsheet_move.png)
+         ![002_2_spreadsheet_click-move.png](images/002_2_spreadsheet_click-move.png)
+         ![002_3_spreadsheet_move.png](images/002_3_spreadsheet_move.png)
 
 #### 二、設定 App Script API Key 與資料夾 ID
 
