@@ -72,14 +72,13 @@
 1. 上傳一張收據圖片到指定雲端資料夾。（如果不放圖片就會顯示錯誤）
    [測試收據圖片](images/getting-started/example_reciept.jpg)
    ![004_1_test_upload-receipt.png](images/getting-started/004_1_test_upload-receipt.png)
-2. **自動觸發**: 稍待片刻，檢查試算表是否自動填入資料。（約 1 分鐘）
-3. **手動觸發**: 點擊上方工具列，儲存旁邊的 Run（執行）。
+2. 點擊上方工具列，儲存旁邊的 Run（執行）。
    ![004_2_test_run-function.png](images/getting-started/004_2_test_run-function.png)
    - 如果尚未設定權限，會顯示警告視窗，依照視窗指示完成授權。
      ![004_3_test_auth-warning.png](images/getting-started/004_3_test_auth-warning.png)
-4. 確認下方訊息列有顯示「執行完成」。
+3. 確認下方訊息列有顯示「執行完成」。
    ![004_4_test_execution-log.png](images/getting-started/004_4_test_execution-log.png)
-5. 檢查試算表是否自動填入資料。（檢查完後可以刪除圖片與該列資料）
+4. 檢查試算表是否自動填入資料。（檢查完後可以刪除圖片與該列資料）
    ![004_5_test_result.png](images/getting-started/004_5_test_result.png)
 
 #### 四、設定授權
@@ -133,6 +132,8 @@
 ### 注意
 
 - 當您複製舊的試算表時，會把觸發條件 **不會** 一起複製過去，請務必重新設定觸發條件。
+- 當圖片刪除時，記錄在表單上的項目並不會被清除。
+- 重新上傳圖片會重複記錄。
 
 ---
 
