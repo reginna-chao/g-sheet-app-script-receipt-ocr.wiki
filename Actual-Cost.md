@@ -1,4 +1,4 @@
-# 💰 實際費用
+# 💰 費用推測
 
 雖然主要依賴 Google Cloud Platform (GCP) 的免費額度，但若超過額度仍會產生費用。
 
@@ -38,8 +38,17 @@
 - 如果按鈕顯示 "Set up billing"，代表您目前還沒綁定付費帳戶，絕對是 **Free Tier**。
 - 如果配額資訊欄位明確標示為 **Free Tier**，就不必擔心會有帳單。
 
+![004_api_quota_tier.png](images/actual-cost/004_api_quota_tier.png)
+
 ---
 
-_(此處可放入 GCP 帳單截圖或 API 使用量圖表作為範例)_
+## 實際費用
 
-> ![GCP Cost Example](path/to/screenshot_placeholder.png)
+1. 2026 旅行 11 天的用量截圖
+   1. Overview
+      ![001_usage_1_overview.png](images/actual-cost/001_usage_1_overview.png)
+      ![001_usage_2_input-tokens-per-model.png](images/actual-cost/001_usage_2_input-tokens-per-model.png)
+   1. Rate Limits
+      ![002_rate_limit.png](images/actual-cost/002_rate_limit.png)
+   1. Billing
+      ![003_billing.png](images/actual-cost/003_billing.png)
