@@ -70,6 +70,7 @@
 為了確認試算表 App Script 正常運作，建議建立試算表後一定要測試。
 
 1. 上傳一張收據圖片到指定雲端資料夾。（如果不放圖片就會顯示錯誤）
+   [測試收據圖片](images/getting-started/example_reciept.jpg)
    ![004_1_test_upload-receipt.png](images/getting-started/004_1_test_upload-receipt.png)
 2. **自動觸發**: 稍待片刻，檢查試算表是否自動填入資料。（約 1 分鐘）
 3. **手動觸發**: 點擊上方工具列，儲存旁邊的 Run（執行）。
