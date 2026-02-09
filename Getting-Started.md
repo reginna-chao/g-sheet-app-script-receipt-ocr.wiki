@@ -15,6 +15,7 @@
 
 2. 複製試算表範本，複製該份試算表到指定資料夾，選擇一種方式複製即可。
    1. [點我進入AI辨識收據範本](https://docs.google.com/spreadsheets/d/1-SsjJiuG6Cti5zD1-y2Uo7ZuEG3O1sqvAqHFd89CToU/edit?usp=sharing)。
+      1. 檔案 > 建立副本 > 選擇目標資料夾 > 建立副本
    2. [點我複製試算表範本](https://docs.google.com/spreadsheets/d/1-SsjJiuG6Cti5zD1-y2Uo7ZuEG3O1sqvAqHFd89CToU/copy)
       1. 進入畫面會顯示警示，表示說這個試算表有設定 App Script（為了自動辨識收據的必要設定）。
          ![002_1_spreadsheet_copy-warning.png](images/getting-started/002_1_spreadsheet_copy-warning.png)
